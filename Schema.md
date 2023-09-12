@@ -42,8 +42,8 @@
 | `map`         | MapCategoryType | not null              |
 | `created_at`  | datetime        | not null              |
 | `updated_at`  | datetime        | not null              |
-`has_many :comment`
-`has_many :like`
+* `has_many :comment`
+* `has_many :like`
 
 ## likes
 | Column Name | Data Type | Details                        |
@@ -53,5 +53,5 @@
 | `trail_id`    | bigint    | not null, indexed, foreign_key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
-`belongs_to :user`
-`belongs_to :trail`
+* `belongs_to :user`
+* `belongs_to :trail`
