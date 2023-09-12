@@ -6,5 +6,5 @@ Fortrails Live
 * [Feature List](https://github.com/Foris8/Fortrails/wiki/feature-list)
 * [Schema](https://github.com/Foris8/Fortrails/wiki/Schema)
 * [Sample State](https://github.com/Foris8/Fortrails/wiki/Sample-State)
-* Frontend Routes and Components
+* [Frontend Routes](https://github.com/Foris8/Fortrails/wiki/Frontend-Routes)
 * Backend Routes
