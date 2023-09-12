@@ -8,21 +8,21 @@ Fortrails, an Alltrails clone, is a platform to find new hikes, get important in
 * User can use a demo login to try the site
 * User cannot use certain functions without login (save trails or comments)
 
-3.Comments and review rates (09/19, 2 days)
+3.Trails (09/19, 1 days)
+* Logged in user can save their favorite trails
+* Index/Show with Search
+
+
+4.Reviews/Ratings (09/22, 2 days)
+* CRUD (AWS Images)
 * Logged-in user can leave comments and review
 * User can view comments
 * User can edit its own comment
 
-4.Save trials (09/21, 1 days)
-* Logged in user can save the favorite trails
+5.Parks  (09/23, 2 days)
+* Index/Show with Google Maps
 
-
-5.Dashboard and Profile (09/23, 2 days)
-* User has its own profile page and can review their saved trails
-* User can see its following and followers
-* User can see its past reviews
-
-6.Show Trails (09/24, 1 day)
+6.Favorites (09/24, 1 day)
 * User can search for trails and show it on map
 
 7.Production README (09/24, 0.5 days)
