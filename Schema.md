@@ -1,8 +1,8 @@
 # Database Schema
-**Users**
+Users
 
-**Comments**
+Comments
 
-**Trails**
+Trails
 
-**Saves**
+Saves
