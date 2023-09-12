@@ -20,14 +20,19 @@
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | `id`        | bigint    | not null, primary key          |
-| `body`        | string    | not null                       |
-| `author_id`   | integer   | not null, indexed, foreign_key |
-| `created_at`  | datetime  | not null                       |
-| `updated_at`  | datetime  | not null                       |
+| `body`      | string    | not null                       |
+| `trail_id`  | integer   | not null, indexed, foreign_key |
+| `author_id` | integer   | not null, indexed, foreign_key |
+| `created_at`| datetime  | not null                       |
+| `updated_at`| datetime  | not null                       |
 * `author_id` references `users`
 * indexed on `author_id`
 * `belongs_to :author`
+* `trail_id` references `trails`
+* indexed on `trail_id`
+* `belongs_to :trail`
 
 ## Trails
+
 
 ## Saves Trails
