@@ -1,7 +1,7 @@
 # Feature List
 Fortrails, an Alltrails clone, is a platform to find new hikes, get important info and navigate trails, and keep track of ones that you've already completed.
 
-1.Hosting(09/14/2023)
+1. Hosting(09/14/2023)
 
 2. Sign up, login, and demo login (09/17, 2days)
 * Users can sign up, sign in and log out
