@@ -33,6 +33,25 @@
 * `belongs_to :trail`
 
 ## Trails
+| Column Name | Data Type       | Details               |
+|-------------|-----------------|-----------------------|
+| `id`          | bigint          | not null, primary key |
+| `trail_name`  | string          | not null              |
+| `description` | string          | not null              |
+| `photo`       | ImageObject     | not null              |
+| `map`         | MapCategoryType | not null              |
+| `created_at`  | datetime        | not null              |
+| `updated_at`  | datetime        | not null              |
+`has_many :comment`
+`has_many :like`
 
-
-## Saves Trails
+## likes
+| Column Name | Data Type | Details                        |
+|-------------|-----------|--------------------------------|
+| `id`          | bigint    | not null, primary key          |
+| `user_id`     | bigint    | not null, indexed, foreign_key |
+| `trail_id`    | bigint    | not null, indexed, foreign_key |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
+`belongs_to :user`
+`belongs_to :trail`
