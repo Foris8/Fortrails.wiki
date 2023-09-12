@@ -33,17 +33,19 @@
 * `belongs_to :trail`
 
 ## trails
-| Column Name | Data Type       | Details               |
-|-------------|-----------------|-----------------------|
-| `id`          | bigint          | not null, primary key |
-| `trail_name`  | string          | not null              |
-| `description` | string          | not null              |
-| `photo`       | ImageObject     | not null              |
-| `map`         | MapCategoryType | not null              |
-| `created_at`  | datetime        | not null              |
-| `updated_at`  | datetime        | not null              |
+| Column Name | Data Type       | Details                          |
+|-------------|-----------------|----------------------------------|
+| `id`          | bigint          | not null, primary key          |
+| `trail_name`  | string          | not null                       |
+| `description` | string          | not null                       |
+| `photo`       | ImageObject     | not null                       |
+| `map`         | MapCategoryType | not null                       |
+| `park_id`     | integer         | not null, indexed, foreign_key |
+| `created_at`  | datetime        | not null                       |
+| `updated_at`  | datetime        | not null                       |
 * `has_many :comment`
 * `has_many :like`
+* `belongs_to :park`
 
 ## likes
 | Column Name | Data Type | Details                        |
@@ -55,3 +57,13 @@
 | `updated_at`  | datetime  | not null                       |
 * `belongs_to :user`
 * `belongs_to :trail`
+
+## parks
+| Column Name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| `id`          | bigint    | not null, primary key |
+| `park_name`   | string    | not null              |
+| `location`    | string    | not null              |
+| `created_at`  | datetime  | not null              |
+| `updated_at`  | datetime  | not null              |
+* `has_many :trail`
