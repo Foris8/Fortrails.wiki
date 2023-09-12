@@ -17,6 +17,14 @@
 * has_many :saved_trails
 
 ## Comments
+| Column Name | Data Type | Details                        |
+|-------------|-----------|--------------------------------|
+| id          | bigint    | not null, primary key          |
+| body        | string    | not null                       |
+| author_id   | integer   | not null, indexed, foreign_key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+* `author_id` 
 
 ## Trails
 
