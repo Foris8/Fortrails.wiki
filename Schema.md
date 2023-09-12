@@ -24,7 +24,9 @@
 | `author_id`   | integer   | not null, indexed, foreign_key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
-* `author_id` 
+* `author_id` references `users`
+* indexed on `author_id`
+* `belongs_to :author`
 
 ## Trails
 
