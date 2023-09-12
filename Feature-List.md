@@ -22,7 +22,7 @@ Fortrails, an Alltrails clone, is a platform to find new hikes, get important in
 * User can see its following and followers
 * User can see its past reviews
 
-6.Search Users (09/24, 1 day)
-* User can search for other users
+6.Show Trails (09/24, 1 day)
+* User can search for trails and show it on map
 
 7.Production README (09/24, 0.5 days)
