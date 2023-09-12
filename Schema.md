@@ -1,5 +1,5 @@
 # Database Schema
-## Users
+## users
 | Column Name     | Data Type | Details                   |
 |-----------------|-----------|---------------------------|
 | `id`              | bigint    | not null, primary key     |
@@ -16,7 +16,7 @@
 * `has_many :trails`
 * `has_many :saved_trails`
 
-## Comments
+## comments
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | `id`        | bigint    | not null, primary key          |
@@ -32,7 +32,7 @@
 * indexed on `trail_id`
 * `belongs_to :trail`
 
-## Trails
+## trails
 | Column Name | Data Type       | Details               |
 |-------------|-----------------|-----------------------|
 | `id`          | bigint          | not null, primary key |
