@@ -1,40 +1,97 @@
 ```javascript```
 {
   entities: {
-    chirps: {
+    comments: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
+        body: "The trail is the best trail in this city",
+        trailId: 1,
         authorId: 11,
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
+        body: "I like it",
+        trailId: 2,
         authorId: 25,
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
+        body: "Too challenging",
+        trailId: 3,
         authorId: 11,
       }
     },
     users: {
       11: {
         id: 11,
-        username: "blue_macaw",
-        imgUrl: null       
+        username: "Foris",
+        email: "fasdasd@gmail.com"       
       },
       25: {
         id: 25,
-        username: "blue_toucan",
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+        username: "Evelyn",
+        email: "aaaaad@gmail.com" 
       }
     },
     likes: {
         1: {
            id: 1, 
-           userId: 2,
-           chirpId: 1
+           userId: 11,
+           trailId: 1
+        },
+        2: {
+           id: 2, 
+           userId: 11,
+           trailId: 3
+        },
+        3: {
+           id: 3, 
+           userId: 25,
+           trailId: 2
+        }
+    },
+    trails: {
+        1: {
+           id: 1, 
+           trailName: "Stanley Trail",
+           description: "Best trail in vancouver",
+           photo: "abc.jpg",
+           map: googleMap,
+           parkId:1
+
+        },
+        2: {
+           id: 1, 
+           trailName: "Yellowstone Trail",
+           description: "Best trail in Yellow stone",
+           photo: "yellowstone.jpg",
+           map: googleMap,
+           parkId:2
+        },
+        3: {
+           id: 3, 
+           trailName: "Purple Mountain Trail",
+           description: "Best trail in New York State",
+           photo: "Purple.jpg",
+           map: googleMap,
+           parkId:3
+        }
+    },
+    parks: {
+        1: {
+           id: 1, 
+           parkName: "Stanley park",
+           location: "Vancouver"
+        },
+        2: {
+           id: 2, 
+           parkName: "Yellowstone Park",
+           location: "Yellow Stone"
+        },
+        3: {
+           id: 3, 
+           parkName: "Purple Mountain",
+           location: "New York State"
         }
     }
   },
