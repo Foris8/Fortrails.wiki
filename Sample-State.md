@@ -1,26 +1,26 @@
 ```javascript```
 {
   entities: {
-    comments: {
-      1: {
-        id: 1,
-        body: "The trail is the best trail in this city",
-        trailId: 1,
-        authorId: 11,
-      },
-      2: {
-        id: 2,
-        body: "I like it",
-        trailId: 2,
-        authorId: 25,
-      },
-      3: {
-        id: 3,
-        body: "Too challenging",
-        trailId: 3,
-        authorId: 11,
+        comments: {
+            1: {
+                id: 1,
+                    body: "The trail is the best trail in this city",
+                        trailId: 1,
+                            authorId: 11,
       }
-    },
+            2: {
+                id: 2,
+                    body: "I like it",
+                        trailId: 2,
+                            authorId: 25,
+      }
+            3: {
+                id: 3,
+                    body: "Too challenging",
+                        trailId: 3,
+                            authorId: 11,
+      }
+        }
     users: {
       11: {
         id: 11,
