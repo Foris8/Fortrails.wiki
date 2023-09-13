@@ -1,4 +1,4 @@
-```javascript...```
+```JS
 
 {
 entities: {
@@ -106,3 +106,4 @@ errors: {
 },
 session: { currentUserId: 25 }
 }
+```
