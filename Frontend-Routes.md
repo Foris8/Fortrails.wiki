@@ -13,9 +13,17 @@
   * ProfileComponent
   * CommentIndex
   * CommentIndexItem
+  * LikeIndex
+  * LikeIndexItem
 * /comments/new
   * CommentForm
 * /comments/:commentId
   * CommentShow
 * /comments/:commentId/edit
-  * ChirpForm
+  * CommentForm
+* /parks/new
+  * parkForm
+* /parks/:parkId
+  * ParkShow
+* /parks/:parkId/edit
+  * ParkForm
