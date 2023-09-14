@@ -1,29 +1,29 @@
 # Frontend Routes
 
-* /
-  * Splash
-* /login
-  * SessionForm
-* /signup
-  * SessionForm
-* /feed
-  * CommentIndex
-  * CommentIndexItem
-* /users/:userId
-  * ProfileComponent
-  * CommentIndex
-  * CommentIndexItem
-  * LikeIndex
-  * LikeIndexItem
-* /comments/new
-  * CommentForm
-* /comments/:commentId
-  * CommentShow
-* /comments/:commentId/edit
-  * CommentForm
-* /parks/new
-  * parkForm
-* /parks/:parkId
-  * ParkShow
-* /parks/:parkId/edit
-  * ParkForm
+* `/`
+  * `Splash`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `/feed`
+  * `CommentIndex`
+  * `CommentIndexItem`
+* `/users/:userId`
+  * `ProfileComponent`
+  * `CommentIndex`
+  * `CommentIndexItem`
+  * `LikeIndex`
+  * `LikeIndexItem`
+* `/comments/new`
+  * `CommentForm`
+* `/comments/:commentId`
+  * `CommentShow`
+* `/comments/:commentId/edit`
+  * `CommentForm`
+* `/parks/new`
+  * `parkForm`
+* `/parks/:parkId`
+  * `ParkShow`
+* `/parks/:parkId/edit`
+  * `ParkForm`
