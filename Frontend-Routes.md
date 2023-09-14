@@ -7,15 +7,15 @@
 * /signup
   * SessionForm
 * /feed
-  * ChirpIndex
-  * ChirpIndexItem
+  * CommentIndex
+  * CommentIndexItem
 * /users/:userId
   * ProfileComponent
-  * ChirpIndex
-  * ChirpIndexItem
-* /chirps/new
-  * ChirpForm
-* /chirps/:chirpId
-  * ChirpShow
-* /chirps/:chirpId/edit
+  * CommentIndex
+  * CommentIndexItem
+* /comments/new
+  * CommentForm
+* /comments/:commentId
+  * CommentShow
+* /comments/:commentId/edit
   * ChirpForm
