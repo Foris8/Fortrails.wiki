@@ -63,7 +63,6 @@
 |-------------|-----------|-----------------------|
 | `id`          | bigint    | not null, primary key |
 | `park_name`   | string    | not null              |
-| `park_area`   | float     | not null              |
 | `lat`         | float     | not null              |
 | `lng`         | float     | not null              |
 | `created_at`  | datetime  | not null              |
