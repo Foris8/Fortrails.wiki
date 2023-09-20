@@ -38,9 +38,8 @@
 | `id`          | bigint          | not null, primary key          |
 | `trail_name`  | string          | not null                       |
 | `description` | string          | not null                       |
-| `photo`       | ImageObject     | not null                       |
-| `map`         | MapCategoryType | not null                       |
-| `park_id`     | integer         | not null, indexed, foreign_key |
+| `lat`         | float           | not null                       |
+| `lng`         | float           | not null                       |
 | `created_at`  | datetime        | not null                       |
 | `updated_at`  | datetime        | not null                       |
 * `has_many :comment`
